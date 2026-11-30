@@ -161,7 +161,7 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">홈</a>
-    <a class="st-nav-a" href="write.html">일기쓰기</a>
+    <a class="st-nav-a" href="write.html">일기 쓰기</a>
     <a class="st-nav-a is-on" href="global.html">성찰</a>
     <a class="st-nav-a" href="talk.html">이야기</a>
   </div>
@@ -181,7 +181,7 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
     
   </div>
   <div class="st-dset">
-    <form class="st-sec st-dform" data-st="dform" data-tab="성찰목록" data-api="https://script.google.com/macros/s/AKfycby3CkPY0UyF9_ICdKfAX82l0zMKhAkL_86jDFs1DyUtsa7bpoZfCakykBjDnm_QnvaU/exec">
+    <form class="st-sec st-dform" data-st="dform" data-tab="성찰목록" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec">
       <h2 class="st-h">오늘 나를 성찰하면?</h2>
       <div class="st-fl" role="radiogroup" aria-label="분류" data-kind="chips">
         <span>분류</span>
@@ -190,20 +190,22 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
           <label><input type="radio" name="분류" value="반성" required=""><span>반성</span></label>
           <label><input type="radio" name="분류" value="다짐" required=""><span>다짐</span></label>
           <label><input type="radio" name="분류" value="배움" required=""><span>배움</span></label>
+          <label><input type="radio" name="분류" value="기타" required=""><span>기타</span></label>
         </div>
       </div>
       <label class="st-fl"><span>이름</span><input name="이름" required="" placeholder="자신의 이름을 적어주세요." type="text" maxlength="100"></label>
       
       
-      <label class="st-fl"><span>내용</span><textarea name="내용" required="" maxlength="500"></textarea></label><button class="st-btn st-sub" type="submit">저장하기</button>
+      <label class="st-fl"><span>내용</span><textarea name="내용" required="" maxlength="500"></textarea></label>
+      <label class="st-fl"><span>날짜</span><input name="날짜" type="date" data-today=""></label><button class="st-btn st-sub" type="submit">저장하기</button>
       <p class="st-fmsg" aria-live="polite"></p>
     </form>
-    <section class="st-sec st-dlist" data-st="dlist" data-tab="성찰목록" data-api="https://script.google.com/macros/s/AKfycby3CkPY0UyF9_ICdKfAX82l0zMKhAkL_86jDFs1DyUtsa7bpoZfCakykBjDnm_QnvaU/exec" data-show="분류,내용,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-filter="분류">
+    <section class="st-sec st-dlist" data-st="dlist" data-tab="성찰목록" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec" data-show="분류,내용" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20" data-filter="분류">
       <div class="st-dl-top">
         <h2 class="st-h">다른사람들은 무엇을 성찰했을까요?</h2>
         <button class="st-dl-rf" type="button">↻ 새로고침</button>
       </div>
-      <div class="st-dl-out" aria-live="polite"></div>
+      <div class="st-dl-out" aria-live="polite">예시 2<br><br>내용예시 1<br><br>오늘 날짜예시 1<br><br>내용예시 2<br><br>오늘 날짜예시 2<br><br>예시 2<br><br>내용예시 3<br><br>오늘 날짜예시 3</div>
     </section>
     
   </div>
