@@ -161,7 +161,7 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">홈</a>
-    <a class="st-nav-a" href="write.html">일기 쓰기</a>
+    <a class="st-nav-a" href="write.html">일기쓰기</a>
     <a class="st-nav-a" href="global.html">성찰</a>
     <a class="st-nav-a is-on" href="talk.html">이야기</a>
   </div>
@@ -171,11 +171,12 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
   <h1 class="st-h">이야기</h1>
   <p class="st-fmsg" aria-live="polite">함께 이야기 나눠볼까요?</p>
   <div class="st-dset">
+    
+    <button class="st-btn" type="button" data-st="dark">🌙 다크 모드</button>
     <form class="st-sec st-dform" data-st="dform" data-tab="사람들이 남긴 글" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec">
       <h2 class="st-h">나도 이야기 남기기</h2>
       <label class="st-fl"><span>이름</span><input name="이름" required="" placeholder="예: 민수" type="text" maxlength="100"></label>
       <label class="st-fl"><span>내용</span><textarea name="내용" required="" placeholder="하고 싶은 말을 남겨요" maxlength="500"></textarea></label>
-      
       <label class="st-fl"><span>날짜</span><input name="날짜" required="" type="date" data-today=""></label><button class="st-btn st-sub" type="submit">저장하기</button>
       <p class="st-fmsg" aria-live="polite"></p>
     </form>
