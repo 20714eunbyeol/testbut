@@ -161,7 +161,7 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">홈</a>
-    <a class="st-nav-a is-on" href="write.html">일기 쓰기</a>
+    <a class="st-nav-a is-on" href="write.html">일기쓰기</a>
     <a class="st-nav-a" href="global.html">성찰</a>
     <a class="st-nav-a" href="talk.html">이야기</a>
   </div>
@@ -171,12 +171,12 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
   <h1 class="st-h">오늘 나의 하루는,,,</h1>
   <div class="st-dset">
     <div class="st-dset">
+            <button class="st-btn" type="button" data-st="dark">🌙 다크 모드</button>
             <form class="st-sec st-dform" data-st="dform" data-tab="별점" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec">
               <h2 class="st-h">별점 남기기</h2>
-              <label class="st-fl"><span>날짜</span><input name="날짜" required="" type="date" data-today=""></label>
-              <label class="st-fl"><span>별점</span><select name="별점" required="" data-kind="rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></label>
-              <label class="st-fl"><span>점수로 표현한다면?</span><div class="st-uw"><input name="점수로 표현한다면?" type="range" min="0" max="100" step="1" value="50"><output class="st-rv"></output></div></label>
-              <button class="st-btn st-sub" type="submit">저장하기</button>
+              <label class="st-fl"><label class="st-fl"><span>날짜</span><input name="날짜" type="date" data-today=""></label>
+<span>별점</span><select name="별점" required="" data-kind="rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></label>
+              <label class="st-fl"><span>점수로 표현한다면?</span><div class="st-uw"><input name="점수로 표현한다면?" type="range" min="0" max="100" step="1" value="50"><output class="st-rv"></output></div></label><button class="st-btn st-sub" type="submit">저장하기</button>
               <p class="st-fmsg" aria-live="polite"></p>
             </form>
             
@@ -186,7 +186,7 @@ body{margin:0;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webk
               
             </section>
           </div>
-    <form class="st-sec st-dform" data-st="dform" data-tab="기록장" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec" style="border-width: 4px; border-style: solid; border-color: rgb(93, 65, 195);">
+    <form class="st-sec st-dform" data-st="dform" data-tab="기록장" data-api="https://script.google.com/macros/s/AKfycbyktddVW2Bs2p0zR1XoznJNGcirkwbUCd9abLSonISODvMrJ2MijgkGuw2M5Cfb1QMn/exec" style="border-width: 1px; border-style: double; border-color: rgb(93, 65, 195);">
       <h2 class="st-h">오늘의 기록</h2>
       <label class="st-fl"><span>닉네임</span><input name="닉네임" required="" placeholder="예:김수한무, 태조 왕건" type="text" maxlength="100"></label>
       <label class="st-fl"><span>날짜</span><input name="날짜" required="" type="date" data-today=""></label>
